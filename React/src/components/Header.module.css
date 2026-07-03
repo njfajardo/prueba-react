@@ -1,0 +1,23 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(135deg, #4f3be0 0%, var(--color-primary) 100%);
+  color: var(--color-white);
+  padding: var(--space-16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__button {
+  background: none;
+  border: 0;
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+.header__title {
+  font-size: 18px;
+  font-weight: 600;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "claro-react-sin-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter React con Node y npm, sin framework",
+  "scripts": {
+    "dev": "parcel index.html --port 5173",
+    "build": "parcel build index.html --dist-dir dist --public-url ./",
+    "clean": "rimraf .parcel-cache dist"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0",
+    "rimraf": "^6.0.1"
+  }
+}

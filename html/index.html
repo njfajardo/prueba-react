@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+</head>
+<body>
+    <header class="header u-flex u-items-center u-justify-between">
+        <button class="header__button">
+            <span class="material-symbols-rounded">menu</span>
+        </button>
+        <h1 class="header__title">Mis movimientos</h1>
+        <button class="header__button">
+            <span class="material-symbols-rounded">notifications</span>
+        </button>
+    </header>
+    <main class="u-pb-64 u-pt-64">
+        <div class="balance-card u-flex u-justify-between u-items-center">
+            <div>
+                <p class="balance-card__label">Saldo disponible</p>
+                <p class="balance-card__amount">$ 125.430,50</p>
+                <p class="balance-card__last-update">Última actualización: Hoy 09:40</p>
+            </div>
+            <button class="balance-card__button">
+                <span class="material-symbols-rounded">visibility</span>
+            </button>
+        </div>
+        <div class="movement-list">
+            <div class="u-flex u-justify-between u-items-center">
+                <h2 class="movement-list__title">Movimientos recientes</h2>
+                <a href="#" class="movement-list__view-more">Ver todos</a>
+            </div>
+            <div class="movement-item">
+                <div class="u-flex u-items-center u-gap-12">
+                    <div class="movement-item__icon-container movement-item__icon-container--income">
+                        <span class="material-symbols-rounded">arrow_downward</span>
+                    </div>
+                    <div>
+                        <p class="movement-item__concept">Transferencia recibida</p>
+                        <p class="movement-item__date">20 Jun 2026 09:15</p>
+                    </div>
+                </div>
+                <p class="movement-item__amount movement-item__amount--income">+ $15.000,00</p>
+            </div>
+            <div class="movement-item">
+                <div class="u-flex u-items-center u-gap-12">
+                    <div class="movement-item__icon-container movement-item__icon-container--expense">
+                        <span class="material-symbols-rounded">arrow_upward</span>
+
+                    </div>
+                    <div>
+                        <p class="movement-item__concept">Pago en supermercado</p>
+                        <p class="movement-item__date">21 Jun 2026 14:23</p>
+                    </div>
+                </div>
+                <p class="movement-item__amount movement-item__amount--expense">- $8.500,00</p>
+            </div>
+            <div class="movement-item">
+                <div class="u-flex u-items-center u-gap-12">
+                    <div class="movement-item__icon-container movement-item__icon-container--expense">
+                        <span class="material-symbols-rounded">arrow_upward</span>
+
+                    </div>
+                    <div>
+                        <p class="movement-item__concept">Recarga celular</p>
+                        <p class="movement-item__date">22 Jun 2026 11:02</p>
+                    </div>
+                </div>
+                <p class="movement-item__amount movement-item__amount--expense">- $2.000,00</p>
+            </div>
+            <div class="movement-item">
+                <div class="u-flex u-items-center u-gap-12">
+                    <div class="movement-item__icon-container movement-item__icon-container--income">
+                        <span class="material-symbols-rounded">arrow_downward</span>
+
+                    </div>
+                    <div>
+                        <p class="movement-item__concept">Devolución</p>
+                        <p class="movement-item__date">23 Jun 2026 10:30</p>
+                    </div>
+                </div>
+                <p class="movement-item__amount movement-item__amount--income">+ $3.200,00</p>
+            </div>
+            <div>
+                <button class="button button--secondary">Ver más movimientos</button>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-item footer-item--active">
+            <span class="material-symbols-rounded">home</span>
+            <span class="footer-item__label">Inicio</span>
+        </div>
+        <div class="footer-item">
+            <span class="material-symbols-rounded">list</span>
+            <span class="footer-item__label">Movimientos</span>
+        </div>
+        <div class="footer-item">
+            <span class="material-symbols-rounded">credit_card</span>
+            <span class="footer-item__label">Tarjetas</span>
+        </div>
+        <div class="footer-item">
+            <span class="material-symbols-rounded">person</span>
+            <span class="footer-item__label">Perfil</span>
+        </div>
+    </footer>
+</body>
+</html>

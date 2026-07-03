@@ -1,0 +1,19 @@
+.movementList {
+    padding: 0 var(--space-16) var(--space-16);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+    padding-bottom: var(--space-64);
+}
+
+.movementList__title {
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-semibold);
+}
+
+.movementList__viewMore {
+    font-size: var(--font-size-small);
+    color: var(--color-primary);
+    font-weight: var(--font-weight-semibold);
+    text-decoration: none;
+}

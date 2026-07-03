@@ -1,0 +1,52 @@
+
+.balanceCard {
+  margin: var(--space-16);
+  padding: var(--space-16);
+  border-radius: var(--radius-12);
+  background: linear-gradient(135deg, #5d43f2 0%, #7a5dfb 100%);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.balanceCard__label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: var(--space-8);
+}
+
+.balanceCard__amount {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.balanceCard__meta {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-top: var(--space-8);
+}
+
+.balanceCard__toggle {
+  background: none;
+  border: 0;
+  color: var(--color-white);
+  cursor: pointer;
+}
+
+.balanceCard__button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.balanceCard__lastUpdate {
+    margin-top: var(--space-8);
+    font-size: var(--font-size-small);
+    opacity: 0.9;
+}
+
+.balanceCard__button span {
+    color: var(--color-white);
+}
